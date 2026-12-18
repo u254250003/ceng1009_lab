@@ -38,8 +38,6 @@
 #         t.goto(x,y)
 # infile.close()
 # wn.exitonclick()
-import sys
-from itertools import count
 
 
 # outfile = open("numbers.txt", "w")
@@ -109,3 +107,12 @@ from itertools import count
 # print(check.read())
 # check.close()
 #
+# def filter_even(filename):
+#     with open(filename,"r") as file:
+#         for line in file:
+#             for item in line.split():
+#                 number = int(item)
+#                 if number % 2 == 0:
+#                     print(number)
+#
+# filter_even("values.txt")
